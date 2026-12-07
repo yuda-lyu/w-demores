@@ -1,9 +1,10 @@
 {
   "name": "w-demores",
-  "version": "1.0.50",
+  "version": "1.0.51",
+  "description": "示範用之音訊、資料、圖片、3D模型與影片素材包",
   "dependencies": {},
   "devDependencies": {
-    "w-package-tools": "^1.1.36"
+    "w-package-tools": "^1.1.37"
   },
   "scripts": {
     "test": ""
@@ -16,7 +17,11 @@
     "package",
     "tool",
     "resources",
-    "demo"
+    "demo",
+    "素材",
+    "示範資料",
+    "stl",
+    "mp3"
   ],
   "author": "yuda-lyu(semisphere)",
   "license": "MIT"
