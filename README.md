@@ -19,7 +19,7 @@ Resources for demo.
 
 ## API 一覽
 <!-- wpt:api:start -->
-(發布時由 modifyReadme 依 JSDoc 產生)
+無程式 API(素材包,檔案位於 `res/`)
 <!-- wpt:api:end -->
 
 ## Installation
