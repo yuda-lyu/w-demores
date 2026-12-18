@@ -1,10 +1,10 @@
 {
   "name": "w-demores",
-  "version": "1.0.53",
+  "version": "1.0.54",
   "description": "示範用之音訊、資料、圖片、3D模型與影片素材包",
   "dependencies": {},
   "devDependencies": {
-    "w-package-tools": "^1.1.40"
+    "w-package-tools": "^1.1.41"
   },
   "scripts": {
     "test": ""
